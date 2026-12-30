@@ -16,6 +16,8 @@
 .row input {
     margin-bottom: 5px;
     border-radius: 10px;
-    padding: 13px 44px;
     border: 2px black solid;
+    font-size: 1.2rem;
+    height: 40px;
+    width: 230px;
 }
