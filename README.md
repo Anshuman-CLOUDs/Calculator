@@ -13,6 +13,7 @@
 ## Miskate I made during this project
 - Although I didn't use any AI to make this project but used AI to write README.md but I learned the lesson that Readme should be written in the own word. So not a single line in this project written by AI including README.md.
 - Git branching mistake my main branch and Anshuman-CLOUDs branch were not upto date so some merge conflict happend then I got panicked then removed the folder from my laptop then again cloned the project from github.
+- I didn't merged the branch and thought the project is done and got rejected again, but my sub branch was all good.
 
 ## What I learned 
 - This is my first project using Java Script before I knew only HTML and CSS only. I learned to use Git and branch mechanism. I learned to write code in Java Script. I knew how to write code in C only to it was a little easy for me to understand the logics.
